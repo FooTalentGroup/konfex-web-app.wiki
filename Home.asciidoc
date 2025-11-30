@@ -1,0 +1,20 @@
+# Welcome to the konfex-web-app wiki!
+
+## General
+- Home (Bienvenida)
+- Glosario de Términos (Negocio)
+
+## Procesos
+- Definition of Done
+- Guía de Git & Branching
+- Estándares de Código
+
+## Técnico
+- Arquitectura
+- Documentación API
+- Base de Datos (Diagrama ER)
+- Guía de Despliegue (Deploy)
+
+## Soporte
+- FAQs
+- Contactos de Emergencia
